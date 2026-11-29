@@ -69,7 +69,7 @@ export default function FilterDialog({
           </FormControl>
 
           <TextField
-            label="Max Rent (optional)"
+            label="Max Rent"
             type="number"
             value={draft.maxRent ?? ""}
             onChange={(e) =>

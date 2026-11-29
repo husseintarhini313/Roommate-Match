@@ -1,3 +1,16 @@
 node_modules/
 .env
 dist/
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.xlsx
+TC-*
+*.postman_collection.json
+*.postman_environment.json
+*.postman_test_run
+PROJECT_OVERVIEW.md
+ROOMMATCH_SUMMARY.md
