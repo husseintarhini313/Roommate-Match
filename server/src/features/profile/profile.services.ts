@@ -27,7 +27,7 @@ export async function updateProfile(userId: string, data: UpdateProfile){
     const profile= await Profile.findOneAndUpdate(
         {userId},
         {$set: data},
-        {new: true}
+        {returnDocument: "after"}
     );
 
     if(!profile)
